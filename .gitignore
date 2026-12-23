@@ -1,0 +1,25 @@
+# Personal learning references
+chapter-file-map*
+**/chapter-file-map*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Development
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
